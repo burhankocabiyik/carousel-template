@@ -33,7 +33,7 @@ Claude Code skill entegrasyonu sayesinde tek komutla çalışır:
 **1. Repoyu klonla**
 
 ```bash
-git clone https://github.com/Arif-Ata-Kosker/carousel-template.git
+git clone https://github.com/burhankocabiyik/carousel-template.git
 cd carousel-template
 ```
 
